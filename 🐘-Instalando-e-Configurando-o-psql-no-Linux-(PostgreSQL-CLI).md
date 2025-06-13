@@ -1,7 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Claro, Roberto! Aqui está o artigo completo com a <strong>formatação corrigida</strong>, especialmente na parte da tabela de erros, e com o Markdown todo pronto pra colar no Wiki sem bugs:</p>
-<hr>
+<!--StartFragment--><html><head></head><body>
 <h1>🐘 Instalando e Configurando o <code inline="">psql</code> no Linux (PostgreSQL CLI)</h1>
 <p>Se você quer acessar o PostgreSQL direto pelo terminal, o comando mágico é o <code inline="">psql</code>. Esse é o <strong>cliente de linha de comando oficial</strong> do Postgres e te permite conectar, criar tabelas, executar queries e muito mais.</p>
 <p>Este guia vai te mostrar <strong>como instalar, configurar e começar a usar o <code inline="">psql</code> no Linux</strong>, passo a passo.</p>
@@ -105,7 +104,5 @@ could not connect to server: Connection refused | O container Postgres pode não
 <pre><code class="language-bash">PGPASSWORD=local psql -h localhost -p 5432 -U postgres
 </code></pre>
 <p>Se abrir o terminal do <code inline="">psql</code>, deu certo! 🙌</p>
-<hr>
-<p>Se quiser, posso te ajudar a transformar esse conteúdo em uma versão com links navegáveis no próprio Wiki ou montar uma estrutura com índice de tópicos. Só avisar!</p></body></html><!--EndFragment-->
 </body>
 </html>
