@@ -1,7 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
-<h1>🐘 Instalando e Configurando o <code inline="">psql</code> no Linux (PostgreSQL CLI)</h1>
 <p>Se você quer acessar o PostgreSQL direto pelo terminal, o comando mágico é o <code inline="">psql</code>. Esse é o <strong>cliente de linha de comando oficial</strong> do Postgres e te permite conectar, criar tabelas, executar queries e muito mais.</p>
 <p>Este guia vai te mostrar <strong>como instalar, configurar e começar a usar o <code inline="">psql</code> no Linux</strong>, passo a passo.</p>
 <hr>
