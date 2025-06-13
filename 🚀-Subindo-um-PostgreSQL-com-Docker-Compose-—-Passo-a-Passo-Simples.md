@@ -4,7 +4,9 @@ Se você quer rodar um banco PostgreSQL no seu projeto usando Docker Compose, es
 
 👉 Dica de organização: é comum criar uma pastinha chamada `infra` no seu projeto pra colocar esse tipo de coisa. Assim, seu projeto fica organizado e cada coisa no seu lugar.
 
----
+> 💡 **Ah, e depois que subir o banco, você vai precisar de alguma forma de acessá-lo**. Pode usar uma interface gráfica como o DBeaver, mas também dá pra acessar direto do terminal com o `psql`.
+> Se quiser aprender a instalar e usar o `psql` no Linux, tem um guia completo neste mesmo Wiki:
+> 🔗 [[🐘 Instalando e Configurando o psql no Linux (PostgreSQL CLI)](https://github.com/Lajuro/clone-tabnews/wiki/%F0%9F%90%98-Instalando-e-Configurando-o-psql-no-Linux-(PostgreSQL-CLI))](https://github.com/Lajuro/clone-tabnews/wiki/%F0%9F%90%98-Instalando-e-Configurando-o-psql-no-Linux-%28PostgreSQL-CLI%29)
 
 ## 🔍 Escolhendo a imagem do PostgreSQL no Docker Hub
 
